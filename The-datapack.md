@@ -1,0 +1,3 @@
+The bID datapack# 
+The bID datapack is a library datapack aimed at mapmakers and commandcoders to simplyfy working with blocks and items. Each block gets its own ID which can be used in commands and function scripts. bID is short for block identification which is not a very creative name.
+To install it, unzip the file and generate whatever block library you want by editing the blocknames file and running the generator. If you want a library with all block variants minecraft has, take the bID Folder from "complete datapacks" and drop it into the datapacks folder of your world.
